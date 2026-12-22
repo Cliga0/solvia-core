@@ -2201,6 +2201,8 @@ __metadata:
   dependencies:
     "@nestjs/common": "npm:12.3.0"
     "@nestjs/core": "npm:12.3.0"
+    "@solvia/database": "workspace:*"
+    "@solvia/identity-access": "workspace:*"
     "@solvia/infrastructure": "workspace:*"
     "@solvia/shared": "workspace:*"
     dotenv: "npm:16.4.5"
