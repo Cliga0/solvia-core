@@ -1,0 +1,21 @@
+{
+  "name": "infrastructure",
+  "projectType": "library",
+  "tags": ["scope:infrastructure", "type:adapter"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc -p tsconfig.build.json",
+        "cwd": "packages/infrastructure"
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "oxlint -c .oxlintrc.json packages/infrastructure/src && oxfmt --check packages/infrastructure/src",
+        "cwd": "."
+      }
+    }
+  }
+}

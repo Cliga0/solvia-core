@@ -1,0 +1,35 @@
+{
+  "name": "solvia-api",
+  "projectType": "application",
+  "tags": ["scope:api", "type:application"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "nest build --path tsconfig.build.json",
+        "cwd": "apps/solvia-api"
+      }
+    },
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "nest start --watch",
+        "cwd": "apps/solvia-api"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "jest --config apps/solvia-api/jest.config.cjs --runInBand",
+        "cwd": "."
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "oxlint -c .oxlintrc.json apps/solvia-api/src && oxfmt --check apps/solvia-api/src",
+        "cwd": "."
+      }
+    }
+  }
+}

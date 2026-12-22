@@ -1,0 +1,11 @@
+{
+  "name": "@solvia/authorization",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@solvia/identity-access": "workspace:*",
+    "zod": "4.6.7"
+  }
+}

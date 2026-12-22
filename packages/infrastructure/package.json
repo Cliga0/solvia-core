@@ -1,0 +1,13 @@
+{
+  "name": "@solvia/infrastructure",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "dependencies": {
+    "@opentelemetry/api": "1.9.1",
+    "@solvia/shared": "workspace:*",
+    "bullmq": "5.78.0",
+    "ioredis": "5.10.1"
+  }
+}

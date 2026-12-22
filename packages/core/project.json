@@ -1,0 +1,28 @@
+{
+  "name": "core",
+  "projectType": "library",
+  "tags": ["scope:core", "type:library"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc -p tsconfig.build.json",
+        "cwd": "packages/core"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "jest --config packages/core/jest.config.cjs --runInBand",
+        "cwd": "."
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "oxlint -c .oxlintrc.json packages/core/src && oxfmt --check packages/core/src",
+        "cwd": "."
+      }
+    }
+  }
+}

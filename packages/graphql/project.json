@@ -1,0 +1,28 @@
+{
+  "name": "graphql",
+  "projectType": "library",
+  "tags": ["scope:api", "type:adapter"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc -p tsconfig.build.json",
+        "cwd": "packages/graphql"
+      }
+    },
+    "test": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "jest --config packages/graphql/jest.config.cjs --runInBand",
+        "cwd": "."
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "oxlint -c .oxlintrc.json packages/graphql/src && oxfmt --check packages/graphql/src",
+        "cwd": "."
+      }
+    }
+  }
+}
